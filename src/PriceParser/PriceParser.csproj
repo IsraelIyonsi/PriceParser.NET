@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -11,7 +11,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 
     <PackageId>PriceParser.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Zero-dependency price extraction for .NET: pull a decimal amount and the raw currency token out of free text, with separator heuristics for 1,234.56 and 1.234,56 styles. A .NET port of the behavior of Python's price-parser.</Description>
     <PackageTags>price;price-parser;currency;parse;money;scraping;decimal;amount;ecommerce;fintech</PackageTags>
